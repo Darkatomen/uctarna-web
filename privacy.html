@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Účtárna – ochrana osobních údajů</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 16px; line-height: 1.6; color: #1a1a1a; background: #fff; }
+  h2 { margin-top: 28px; font-size: 1.15em; }
+  .muted { color: #666; }
+</style>
+</head>
+<body>
+<h1>Zásady ochrany osobních údajů</h1>
+<p class="muted">Aplikace Účtárna · platné od 11. 12. 2026</p>
+
+<h2>Kde jsou data uložena</h2>
+<p>Účtárna je desktopová aplikace, která běží výhradně na počítači uživatele. Všechna účetní data (faktury, doklady, odběratelé, nastavení) jsou uložena v lokální databázi na tomto počítači. Autor aplikace nemá ke svým ani k cizím datům žádný přístup a aplikace mu nic neodesílá.</p>
+
+<h2>Data z účtu Google</h2>
+<p>Pokud uživatel v Nastavení připojí Google Disk, aplikace požádá o tato oprávnění:</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/drive.file</code> – vytváření a aktualizace souborů záloh na Google Disku uživatele. Aplikace vidí pouze soubory, které sama vytvořila, a k ostatnímu obsahu Disku přístup nemá.</li>
+  <li><code>https://www.googleapis.com/auth/userinfo.email</code> – zobrazení e-mailu připojeného účtu v aplikaci.</li>
+</ul>
+<p>Přístupový (refresh) token se ukládá jen lokálně, šifrovaný přes systémové úložiště klíčů. Do záloh na Google Disku se přihlašovací údaje ke Google nikdy nenahrávají.</p>
+<p>Data z účtu Google se používají jen k zálohování na Disk uživatele. Nepředávají se třetím stranám, nepoužívají se k reklamě ani k trénování modelů umělé inteligence. Používání a předávání informací získaných z Google API se řídí <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, včetně požadavků Limited Use.</p>
+
+<h2>Další online služby</h2>
+<p>Aplikace se kromě Google Disku připojuje jen k veřejným službám:</p>
+<ul>
+  <li>ARES (Ministerstvo financí ČR) – dohledání firmy podle IČO,</li>
+  <li>Česká národní banka – denní kurzy měn.</li>
+</ul>
+<p>Těmto službám se posílá jen dotaz (IČO, datum) a žádné další údaje.</p>
+
+<h2>Odvolání přístupu a smazání dat</h2>
+<p>Přístup k Google Disku lze kdykoli zrušit v aplikaci tlačítkem „Odpojit“ nebo na stránce <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Zálohy na Disku zůstávají ve vlastnictví uživatele a může je kdykoli smazat. Lokální data lze smazat odinstalováním aplikace a odstraněním její datové složky.</p>
+
+<h2>Kontakt</h2>
+<p>Dotazy k ochraně osobních údajů: <a href="mailto:KONTAKT@EXAMPLE.COM">KONTAKT@EXAMPLE.COM</a></p>
+</body>
+</html>
